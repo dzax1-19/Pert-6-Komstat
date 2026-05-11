@@ -5,4 +5,4 @@ max(mtcars$mpg)
 min(mtcars$mpg)
 
 plot(mtcars$mpg)
-
+boxplot(mtcars$mpg)
