@@ -7,3 +7,5 @@ plot(mtcars$mpg)
 boxplot(mtcars$mpg)
 plot(mtcars$cyl)
 hist(mtcars$mpg)
+
+hist(mtcars$cyl)
